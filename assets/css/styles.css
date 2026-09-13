@@ -875,10 +875,12 @@ img {
 }
 
 .about-wrapper{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:80px;
+    display: flex;
+    align-items: center;
+    justify-content: center; /* pulls both sides inward */
+    gap: 180px;               /* reduced from 80px */
+    max-width: 1200px;       /* keeps it nicely contained on wide screens */
+    margin: 0 auto;          /* centers the whole container */
 }
 
 .about-left{
@@ -916,12 +918,14 @@ img {
 
 .about-right{
     flex:1;
+    
 }
 
-.about-right h3{
-    color:#fff;
-    font-size:34px;
-    margin-bottom:20px;
+.about-right h3 {
+    color: #fff;
+    font-size: 32px;        /* slightly reduced from 34px to fit better */
+    margin-bottom: 20px;
+    white-space: nowrap;    /* forces text into one line */
 }
 
 .about-right p{
